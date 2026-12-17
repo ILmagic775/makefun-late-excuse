@@ -1,3 +1,5 @@
+"""Write the one-line late-to-work excuse to /output/entry.txt."""
+
 import os
 
 ENTRY = "Sorry I'm late — a duck family crossed the road, turned back, then held a meeting, and I couldn't interrupt democracy."
