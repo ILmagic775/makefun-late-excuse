@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = "Sorry I'm late — a duck family crossed the road, turned back, then held a meeting, and I couldn't interrupt democracy."
+ENTRY = "Sorry I'm late — my GPS rerouted me into a parade, and for six blocks I was, unwillingly, the grand marshal."
 
 
 def main():

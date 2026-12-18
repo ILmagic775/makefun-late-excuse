@@ -1,4 +1,4 @@
-# I Couldn't Interrupt Duck Democracy
+# Unwillingly, the Grand Marshal
 
 [![make.fun](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
 [![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/ILmagic775/makefun-late-excuse/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/leaderboard)
@@ -6,6 +6,6 @@
 
 Bounty: https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf
 
-> Sorry I'm late — a duck family crossed the road, turned back, then held a meeting, and I couldn't interrupt democracy.
+> Sorry I'm late — my GPS rerouted me into a parade, and for six blocks I was, unwillingly, the grand marshal.
 
 Run: `python3 main.py`
